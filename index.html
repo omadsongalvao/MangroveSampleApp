@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mangrove Collector</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#2d572c">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌿 Mangrove Collector</h1>
+
+<div class="card">
+
+<h2>Nova Coleta</h2>
+
+<input type="text" id="codigo" placeholder="Código da amostra">
+
+<input type="text" id="amostra" placeholder="Código da amostra de solo">
+
+<input type="text" id="ponto" placeholder="Ponto de coleta">
+
+<input type="number" id="profundidade" placeholder="Profundidade do solo (cm)">
+
+<input type="number" id="salinidade" placeholder="Salinidade">
+
+<input type="number" id="temperatura" placeholder="Temperatura do solo °C">
+
+<textarea id="observacao" placeholder="Observações"></textarea>
+
+<button onclick="capturarGPS()">📍 Capturar GPS</button>
+
+<div id="gpsBox">
+Latitude: ---<br>
+Longitude: ---
+</div>
+
+<button class="salvar" onclick="salvarColeta()">💾 Salvar Coleta</button>
+
+<button class="exportar" onclick="exportarCSV()">⬇ Exportar CSV</button>
+
+</div>
+
+<div class="card">
+<h2>Coletas Salvas</h2>
+<div id="lista"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

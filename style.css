@@ -1,0 +1,66 @@
+body{
+.container{
+    max-width:700px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#1d3b1d;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+input,
+select,
+textarea,
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+    box-sizing:border-box;
+}
+
+textarea{
+    resize:vertical;
+    min-height:80px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.salvar{
+    background:#2d572c;
+    color:white;
+}
+
+.exportar{
+    background:#8b5a2b;
+    color:white;
+}
+
+#gpsBox{
+    margin-top:15px;
+    padding:10px;
+    background:#eef7eb;
+    border-radius:10px;
+}
+
+.item{
+    background:#f2f2f2;
+    padding:10px;
+    border-radius:10px;
+    margin-top:10px;
+}
